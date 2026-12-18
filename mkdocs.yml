@@ -1,0 +1,7 @@
+site_name: Eman Al Ameri Accounts Auditing
+site_description: Eman Al Ameri Accounts Auditing - Abu Dhabi
+docs_dir: docs
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
